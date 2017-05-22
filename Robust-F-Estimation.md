@@ -1,3 +1,4 @@
+F is estimated using RANSAC algorithm. 
 ### Algorithm
 * Extract SIFT feature 
 * Extract feature matches
