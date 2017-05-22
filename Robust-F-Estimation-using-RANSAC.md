@@ -1,4 +1,3 @@
-# Robust F Estimation using RANSAC
 ### Algorithm
 * Extract SIFT feature 
 * Extract feature matches
